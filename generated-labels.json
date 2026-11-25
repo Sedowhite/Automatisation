@@ -4382,5 +4382,13 @@
     "priceUnit": 1350,
     "priceWholesale": 10000,
     "generatedAt": "2026-11-16T13:05:43.763Z"
+  },
+  {
+    "name": "Débardeurs 3500F/",
+    "category": "Divers",
+    "code": "DIV-046",
+    "priceUnit": 36000,
+    "priceWholesale": null,
+    "generatedAt": "2026-11-25T13:45:20.897Z"
   }
 ]
