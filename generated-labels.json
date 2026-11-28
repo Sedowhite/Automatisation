@@ -4392,19 +4392,19 @@
     "generatedAt": "2026-11-25T13:45:20.897Z"
   },
   {
-    "name": "Bracelet + bague 1400F/",
+    "name": "Bracelet + bague",
     "category": "Bijoux > Bracelets",
     "code": "BRA-079",
-    "priceUnit": 12000,
-    "priceWholesale": null,
+    "priceUnit": 1400,
+    "priceWholesale": 12000,
     "generatedAt": "2026-11-28T17:45:21.813Z"
   },
   {
-    "name": "Montre cuire 1800F/",
+    "name": "Montre cuire",
     "category": "Montres",
     "code": "MON-072",
-    "priceUnit": 16500,
-    "priceWholesale": null,
+    "priceUnit": 1800,
+    "priceWholesale": 16500,
     "generatedAt": "2026-11-28T17:45:32.186Z"
   }
 ]
