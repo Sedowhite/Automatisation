@@ -4438,5 +4438,21 @@
     "priceUnit": 700,
     "priceWholesale": 4500,
     "generatedAt": "2026-12-02T13:20:35.620Z"
+  },
+  {
+    "name": "Bracelet 1350F/",
+    "category": "Bijoux > Bracelets",
+    "code": "BRA-080",
+    "priceUnit": 10500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-02T13:50:24.239Z"
+  },
+  {
+    "name": "Bracelet 3 en 1 1800F/",
+    "category": "Bijoux > Bracelets",
+    "code": "BRA-081",
+    "priceUnit": 16000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-02T13:50:40.377Z"
   }
 ]
