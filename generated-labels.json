@@ -4414,5 +4414,13 @@
     "priceUnit": 500,
     "priceWholesale": 15000,
     "generatedAt": "2026-12-02T12:25:26.169Z"
+  },
+  {
+    "name": "Porte clé 1200F/",
+    "category": "Divers",
+    "code": "DIV-048",
+    "priceUnit": 10500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-02T12:45:26.097Z"
   }
 ]
