@@ -4416,11 +4416,11 @@
     "generatedAt": "2026-12-02T12:25:26.169Z"
   },
   {
-    "name": "Porte clé 1200F/",
+    "name": "Porte clé",
     "category": "Divers",
     "code": "DIV-048",
-    "priceUnit": 10500,
-    "priceWholesale": null,
+    "priceUnit": 1200,
+    "priceWholesale": 10500,
     "generatedAt": "2026-12-02T12:45:26.097Z"
   }
 ]
