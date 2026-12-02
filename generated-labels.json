@@ -4408,11 +4408,11 @@
     "generatedAt": "2026-11-28T17:45:32.186Z"
   },
   {
-    "name": "Test d'ovulation 500F/",
+    "name": "Test d'ovulation",
     "category": "Divers",
     "code": "DIV-047",
-    "priceUnit": 15000,
-    "priceWholesale": null,
+    "priceUnit": 500,
+    "priceWholesale": 15000,
     "generatedAt": "2026-12-02T12:25:26.169Z"
   }
 ]
