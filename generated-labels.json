@@ -4462,5 +4462,13 @@
     "priceUnit": 1800,
     "priceWholesale": 16000,
     "generatedAt": "2026-12-02T13:55:21.695Z"
+  },
+  {
+    "name": "Chaîne 300F/",
+    "category": "Bijoux > Colliers & Chaînes",
+    "code": "COL-085",
+    "priceUnit": 2500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-02T14:55:18.805Z"
   }
 ]
