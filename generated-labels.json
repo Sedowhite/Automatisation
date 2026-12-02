@@ -4424,19 +4424,19 @@
     "generatedAt": "2026-12-02T12:45:26.097Z"
   },
   {
-    "name": "Boucle accroche 1000F/",
+    "name": "Boucle accroche",
     "category": "Bijoux > Boucles d'oreilles",
     "code": "BOU-052",
-    "priceUnit": 8000,
-    "priceWholesale": null,
+    "priceUnit": 1000,
+    "priceWholesale": 8000,
     "generatedAt": "2026-12-02T13:20:24.833Z"
   },
   {
-    "name": "Chaîne + boucle 700F/",
+    "name": "Chaîne + boucle",
     "category": "Ensembles > Ensembles bijoux",
     "code": "ENS-083",
-    "priceUnit": 4500,
-    "priceWholesale": null,
+    "priceUnit": 700,
+    "priceWholesale": 4500,
     "generatedAt": "2026-12-02T13:20:35.620Z"
   }
 ]
