@@ -4544,11 +4544,11 @@
     "generatedAt": "2026-12-05T12:20:21.489Z"
   },
   {
-    "name": "Boucle plaquette 700F/",
+    "name": "Boucle plaquette",
     "category": "Bijoux > Boucles d'oreilles",
     "code": "BOU-055",
-    "priceUnit": 5000,
-    "priceWholesale": null,
+    "priceUnit": 700,
+    "priceWholesale": 5000,
     "generatedAt": "2026-12-05T12:50:26.605Z"
   }
 ]
