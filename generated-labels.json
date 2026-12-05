@@ -4478,5 +4478,13 @@
     "priceUnit": 2500,
     "priceWholesale": 20000,
     "generatedAt": "2026-12-05T11:05:21.905Z"
+  },
+  {
+    "name": "Montre femme 2500F/",
+    "category": "Montres",
+    "code": "MON-074",
+    "priceUnit": 25000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-05T11:20:26.756Z"
   }
 ]
