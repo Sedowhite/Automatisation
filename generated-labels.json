@@ -4526,5 +4526,13 @@
     "priceUnit": 600,
     "priceWholesale": 4000,
     "generatedAt": "2026-12-05T12:00:34.982Z"
+  },
+  {
+    "name": "Bracelet simple 800F/",
+    "category": "Bijoux > Bracelets",
+    "code": "BRA-082",
+    "priceUnit": 6000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-05T12:10:20.853Z"
   }
 ]
