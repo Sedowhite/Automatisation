@@ -4520,11 +4520,11 @@
     "generatedAt": "2026-12-05T11:50:22.237Z"
   },
   {
-    "name": "Boucle en plaquettes 600F/",
+    "name": "Boucle en plaquettes",
     "category": "Bijoux > Boucles d'oreilles",
     "code": "BOU-054",
-    "priceUnit": 4000,
-    "priceWholesale": null,
+    "priceUnit": 600,
+    "priceWholesale": 4000,
     "generatedAt": "2026-12-05T12:00:34.982Z"
   }
 ]
