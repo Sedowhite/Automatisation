@@ -4534,5 +4534,13 @@
     "priceUnit": 800,
     "priceWholesale": 6000,
     "generatedAt": "2026-12-05T12:10:20.853Z"
+  },
+  {
+    "name": "Ensemble 4 pieces 2000F/",
+    "category": "Ensembles > Ensembles bijoux",
+    "code": "ENS-086",
+    "priceUnit": 18000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-05T12:20:21.489Z"
   }
 ]
