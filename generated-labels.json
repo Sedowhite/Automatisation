@@ -4496,11 +4496,19 @@
     "generatedAt": "2026-12-05T11:25:29.194Z"
   },
   {
-    "name": "Ensemble enfants 1000F/",
+    "name": "Ensemble enfants",
     "category": "Ensembles > Ensembles bijoux",
     "code": "ENS-084",
-    "priceUnit": 7500,
-    "priceWholesale": null,
+    "priceUnit": 1000,
+    "priceWholesale": 7500,
     "generatedAt": "2026-12-05T11:30:29.721Z"
+  },
+  {
+    "name": "Ensemble enfants 1250F/",
+    "category": "Ensembles > Ensembles bijoux",
+    "code": "ENS-085",
+    "priceUnit": 8500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-05T11:35:26.248Z"
   }
 ]
