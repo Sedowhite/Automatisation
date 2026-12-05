@@ -4472,11 +4472,11 @@
     "generatedAt": "2026-12-02T14:55:18.805Z"
   },
   {
-    "name": "Montre + bracelet femme 2500F/",
+    "name": "Montre + bracelet femme",
     "category": "Montres",
     "code": "MON-073",
-    "priceUnit": 20000,
-    "priceWholesale": null,
+    "priceUnit": 2500,
+    "priceWholesale": 20000,
     "generatedAt": "2026-12-05T11:05:21.905Z"
   }
 ]
