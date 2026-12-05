@@ -4528,11 +4528,11 @@
     "generatedAt": "2026-12-05T12:00:34.982Z"
   },
   {
-    "name": "Bracelet simple 800F/",
+    "name": "Bracelet simple",
     "category": "Bijoux > Bracelets",
     "code": "BRA-082",
-    "priceUnit": 6000,
-    "priceWholesale": null,
+    "priceUnit": 800,
+    "priceWholesale": 6000,
     "generatedAt": "2026-12-05T12:10:20.853Z"
   }
 ]
