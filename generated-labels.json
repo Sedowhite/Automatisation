@@ -4512,11 +4512,11 @@
     "generatedAt": "2026-12-05T11:35:26.248Z"
   },
   {
-    "name": "Boucle a aimant 300F/",
+    "name": "Boucle a aimant",
     "category": "Bijoux > Boucles d'oreilles",
     "code": "BOU-053",
-    "priceUnit": 3000,
-    "priceWholesale": null,
+    "priceUnit": 300,
+    "priceWholesale": 3000,
     "generatedAt": "2026-12-05T11:50:22.237Z"
   }
 ]
