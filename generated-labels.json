@@ -4488,11 +4488,19 @@
     "generatedAt": "2026-12-05T11:20:26.756Z"
   },
   {
-    "name": "Montre femme 2000F/",
+    "name": "Montre femme",
     "category": "Montres",
     "code": "MON-075",
-    "priceUnit": 18000,
-    "priceWholesale": null,
+    "priceUnit": 2000,
+    "priceWholesale": 18000,
     "generatedAt": "2026-12-05T11:25:29.194Z"
+  },
+  {
+    "name": "Ensemble enfants 1000F/",
+    "category": "Ensembles > Ensembles bijoux",
+    "code": "ENS-084",
+    "priceUnit": 7500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-05T11:30:29.721Z"
   }
 ]
