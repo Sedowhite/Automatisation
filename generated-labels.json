@@ -4510,5 +4510,13 @@
     "priceUnit": 1250,
     "priceWholesale": 8500,
     "generatedAt": "2026-12-05T11:35:26.248Z"
+  },
+  {
+    "name": "Boucle a aimant 300F/",
+    "category": "Bijoux > Boucles d'oreilles",
+    "code": "BOU-053",
+    "priceUnit": 3000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-05T11:50:22.237Z"
   }
 ]
