@@ -4566,5 +4566,13 @@
     "priceUnit": 2500,
     "priceWholesale": null,
     "generatedAt": "2026-12-05T15:25:44.153Z"
+  },
+  {
+    "name": "Bracelet femme 1700F/",
+    "category": "Bijoux > Bracelets",
+    "code": "BRA-083",
+    "priceUnit": 13000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-08T23:40:37.692Z"
   }
 ]
