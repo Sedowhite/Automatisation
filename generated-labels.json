@@ -4662,5 +4662,13 @@
     "priceUnit": 1250,
     "priceWholesale": 10000,
     "generatedAt": "2026-12-09T01:50:38.050Z"
+  },
+  {
+    "name": "Médaille 1400F/",
+    "category": "Divers",
+    "code": "DIV-056",
+    "priceUnit": 13000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T02:25:27.815Z"
   }
 ]
