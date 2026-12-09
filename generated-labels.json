@@ -4592,19 +4592,27 @@
     "generatedAt": "2026-12-09T00:05:39.231Z"
   },
   {
-    "name": "Boucle aimanté 600F/",
+    "name": "Boucle aimanté",
     "category": "Divers",
     "code": "DIV-053",
-    "priceUnit": 4500,
-    "priceWholesale": null,
+    "priceUnit": 600,
+    "priceWholesale": 4500,
     "generatedAt": "2026-12-09T00:10:21.839Z"
   },
   {
-    "name": "Crayon beauté grand 400F/",
+    "name": "Crayon beauté grand",
     "category": "Divers",
     "code": "DIV-054",
-    "priceUnit": 3500,
-    "priceWholesale": null,
+    "priceUnit": 400,
+    "priceWholesale": 3500,
     "generatedAt": "2026-12-09T00:10:36.723Z"
+  },
+  {
+    "name": "Clay visage",
+    "category": "Divers",
+    "code": "DIV-055",
+    "priceUnit": 1400,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T00:15:28.568Z"
   }
 ]
