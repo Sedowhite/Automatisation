@@ -4622,5 +4622,21 @@
     "priceUnit": 2500,
     "priceWholesale": 21000,
     "generatedAt": "2026-12-09T00:35:23.791Z"
+  },
+  {
+    "name": "Boucle +chaine Stanley 1200F/",
+    "category": "Ensembles > Ensembles bijoux",
+    "code": "ENS-088",
+    "priceUnit": 9000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T00:50:24.285Z"
+  },
+  {
+    "name": "Boucle+chaine 1200F/",
+    "category": "Ensembles > Ensembles bijoux",
+    "code": "ENS-089",
+    "priceUnit": 9000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T00:50:39.610Z"
   }
 ]
