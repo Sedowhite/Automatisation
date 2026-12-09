@@ -4678,5 +4678,13 @@
     "priceUnit": 2500,
     "priceWholesale": null,
     "generatedAt": "2026-12-09T02:35:23.505Z"
+  },
+  {
+    "name": "Fond de teint 900F/",
+    "category": "Divers",
+    "code": "DIV-058",
+    "priceUnit": 7500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T03:30:24.863Z"
   }
 ]
