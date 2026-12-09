@@ -4576,19 +4576,35 @@
     "generatedAt": "2026-12-08T23:40:37.692Z"
   },
   {
-    "name": "Miroir 600F/",
+    "name": "Miroir",
     "category": "Divers",
     "code": "DIV-051",
-    "priceUnit": 4500,
-    "priceWholesale": null,
+    "priceUnit": 600,
+    "priceWholesale": 4500,
     "generatedAt": "2026-12-09T00:05:22.697Z"
   },
   {
-    "name": "Chiffon visage 300F/",
+    "name": "Chiffon visage",
     "category": "Divers",
     "code": "DIV-052",
+    "priceUnit": 300,
+    "priceWholesale": 3500,
+    "generatedAt": "2026-12-09T00:05:39.231Z"
+  },
+  {
+    "name": "Boucle aimanté 600F/",
+    "category": "Divers",
+    "code": "DIV-053",
+    "priceUnit": 4500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T00:10:21.839Z"
+  },
+  {
+    "name": "Crayon beauté grand 400F/",
+    "category": "Divers",
+    "code": "DIV-054",
     "priceUnit": 3500,
     "priceWholesale": null,
-    "generatedAt": "2026-12-09T00:05:39.231Z"
+    "generatedAt": "2026-12-09T00:10:36.723Z"
   }
 ]
