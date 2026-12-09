@@ -4640,11 +4640,27 @@
     "generatedAt": "2026-12-09T00:50:39.610Z"
   },
   {
-    "name": "Chaine +boucle 1850F/",
+    "name": "Chaine +boucle",
     "category": "Ensembles > Ensembles bijoux",
     "code": "ENS-090",
-    "priceUnit": 16000,
-    "priceWholesale": null,
+    "priceUnit": 1850,
+    "priceWholesale": 16000,
     "generatedAt": "2026-12-09T01:45:24.467Z"
+  },
+  {
+    "name": "Bracelet femme main 1000F/",
+    "category": "Bijoux > Bracelets",
+    "code": "BRA-084",
+    "priceUnit": 8000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T01:50:21.242Z"
+  },
+  {
+    "name": "Bagues mariage 1250F/",
+    "category": "Bijoux > Bagues",
+    "code": "BAG-024",
+    "priceUnit": 10000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T01:50:38.050Z"
   }
 ]
