@@ -4574,5 +4574,21 @@
     "priceUnit": 1700,
     "priceWholesale": 13000,
     "generatedAt": "2026-12-08T23:40:37.692Z"
+  },
+  {
+    "name": "Miroir 600F/",
+    "category": "Divers",
+    "code": "DIV-051",
+    "priceUnit": 4500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T00:05:22.697Z"
+  },
+  {
+    "name": "Chiffon visage 300F/",
+    "category": "Divers",
+    "code": "DIV-052",
+    "priceUnit": 3500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T00:05:39.231Z"
   }
 ]
