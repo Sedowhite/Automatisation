@@ -4670,5 +4670,13 @@
     "priceUnit": 1400,
     "priceWholesale": 13000,
     "generatedAt": "2026-12-09T02:25:27.815Z"
+  },
+  {
+    "name": "Coffret vide",
+    "category": "Divers",
+    "code": "DIV-057",
+    "priceUnit": 2500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T02:35:23.505Z"
   }
 ]
