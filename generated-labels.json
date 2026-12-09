@@ -4638,5 +4638,13 @@
     "priceUnit": 1200,
     "priceWholesale": 9000,
     "generatedAt": "2026-12-09T00:50:39.610Z"
+  },
+  {
+    "name": "Chaine +boucle 1850F/",
+    "category": "Ensembles > Ensembles bijoux",
+    "code": "ENS-090",
+    "priceUnit": 16000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-09T01:45:24.467Z"
   }
 ]
