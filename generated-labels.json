@@ -4704,19 +4704,27 @@
     "generatedAt": "2026-12-14T10:45:24.321Z"
   },
   {
-    "name": "Lingerie culotte plus robe 2500F/",
+    "name": "Lingerie culotte plus robe",
     "category": "Vêtements > Sous-vêtements",
     "code": "LIN-035",
-    "priceUnit": 25000,
-    "priceWholesale": null,
+    "priceUnit": 2500,
+    "priceWholesale": 25000,
     "generatedAt": "2026-12-14T12:25:22.808Z"
   },
   {
-    "name": "Boucle argenté 1500F/",
+    "name": "Boucle argenté",
     "category": "Bijoux > Boucles d'oreilles",
     "code": "BOU-057",
-    "priceUnit": 12000,
-    "priceWholesale": null,
+    "priceUnit": 1500,
+    "priceWholesale": 12000,
     "generatedAt": "2026-12-14T12:25:40.023Z"
+  },
+  {
+    "name": "Montre Calvin klin",
+    "category": "Montres",
+    "code": "MON-076",
+    "priceUnit": 9000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-14T12:30:29.185Z"
   }
 ]
