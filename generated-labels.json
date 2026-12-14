@@ -4694,5 +4694,13 @@
     "priceUnit": 350,
     "priceWholesale": 3000,
     "generatedAt": "2026-12-14T10:35:23.831Z"
+  },
+  {
+    "name": "Lingeries robe+ culotte 2000F/",
+    "category": "Vêtements > Sous-vêtements",
+    "code": "LIN-034",
+    "priceUnit": 20500,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-14T10:45:24.321Z"
   }
 ]
