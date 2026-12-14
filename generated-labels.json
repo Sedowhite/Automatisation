@@ -4734,5 +4734,13 @@
     "priceUnit": 600,
     "priceWholesale": 4000,
     "generatedAt": "2026-12-14T12:35:23.027Z"
+  },
+  {
+    "name": "Slip sans trace demi fesse 800F/",
+    "category": "Vêtements > Sous-vêtements",
+    "code": "LIN-036",
+    "priceUnit": 6000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-14T18:30:37.456Z"
   }
 ]
