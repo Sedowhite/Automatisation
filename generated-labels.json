@@ -4688,11 +4688,11 @@
     "generatedAt": "2026-12-09T03:30:24.863Z"
   },
   {
-    "name": "Boucle 350F/",
+    "name": "Boucle",
     "category": "Bijoux > Boucles d'oreilles",
     "code": "BOU-056",
-    "priceUnit": 3000,
-    "priceWholesale": null,
+    "priceUnit": 350,
+    "priceWholesale": 3000,
     "generatedAt": "2026-12-14T10:35:23.831Z"
   }
 ]
