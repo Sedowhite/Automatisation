@@ -4728,11 +4728,11 @@
     "generatedAt": "2026-12-14T12:30:29.185Z"
   },
   {
-    "name": "Bracelet en perle 600F/",
+    "name": "Bracelet en perle",
     "category": "Bijoux > Bracelets",
     "code": "BRA-085",
-    "priceUnit": 4000,
-    "priceWholesale": null,
+    "priceUnit": 600,
+    "priceWholesale": 4000,
     "generatedAt": "2026-12-14T12:35:23.027Z"
   }
 ]
