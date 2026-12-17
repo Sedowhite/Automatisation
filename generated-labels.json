@@ -4742,5 +4742,13 @@
     "priceUnit": 800,
     "priceWholesale": 6000,
     "generatedAt": "2026-12-14T18:30:37.456Z"
+  },
+  {
+    "name": "Ensemble 3 pieces 1500F/",
+    "category": "Ensembles > Ensembles bijoux",
+    "code": "ENS-091",
+    "priceUnit": 12000,
+    "priceWholesale": null,
+    "generatedAt": "2026-12-17T17:40:24.814Z"
   }
 ]
